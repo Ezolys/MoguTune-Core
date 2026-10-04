@@ -37,6 +37,7 @@
 		"cmd.play.error.missing_permissions.speak": "I don't have permission to speak in voice channel {0}. Please allow \"Speak\".",
 		"cmd.play.error.missing_permissions.send_messages": "I don't have permission to send messages in the text chat of voice channel {0}. Please allow \"Send Messages\".",
 		"cmd.play.error.missing_permissions.embed_links": "I don't have permission to send embeds in voice channel {0}. Please allow \"Embed Links\".",
+		"cmd.play.error.missing_permissions.read_message_history": "I don't have permission to read the message history of the text chat in voice channel {0}. Please allow \"Read Message History\".",
 		"cmd.play.error.missing_permissions.generic": "Missing permissions: {0}",
 		"cmd.play.error.voice_channel_forbidden": "Operation in voice channel {0} was denied. Please check the permission settings.",
 		"cmd.play.error.voice_channel_full": "Voice channel {0} is full and I cannot connect.",

@@ -37,6 +37,7 @@
 		"cmd.play.error.missing_permissions.speak": "ボイスチャンネル {0} で発言する権限がありません。「発言」を許可してください。",
 		"cmd.play.error.missing_permissions.send_messages": "ボイスチャンネル {0} のテキストチャットにメッセージを送信する権限がありません。「メッセージを送信」を許可してください。",
 		"cmd.play.error.missing_permissions.embed_links": "ボイスチャンネル {0} で埋め込みを送信する権限がありません。「埋め込みリンク」を許可してください。",
+		"cmd.play.error.missing_permissions.read_message_history": "ボイスチャンネル {0} のテキストチャットのメッセージ履歴を読む権限がありません。「メッセージ履歴を読む」を許可してください。",
 		"cmd.play.error.missing_permissions.generic": "権限が不足しています: {0}",
 		"cmd.play.error.voice_channel_forbidden": "ボイスチャンネル {0} で操作が拒否されました。権限設定を確認してください。",
 		"cmd.play.error.voice_channel_full": "ボイスチャンネル {0} が満員のため接続できません。",
