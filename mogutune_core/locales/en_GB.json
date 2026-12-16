@@ -147,6 +147,7 @@
 		"msg.q.init.analysis_count": "Chorus analyzed: `{0}/{1}`",
 		"msg.q.init.analysis_progress": "Analyzing chorus... `{0}/{1}`",
 		"msg.q.init.analysis_complete": "Chorus analysis complete `{0}/{1}`",
+		"msg.q.init.analysis_fetching": "Fetching chorus analysis status...",
 		"msg.q.init.analysis_unavailable": "Could not fetch chorus analysis status.",
 		"msg.q.init.analysis_note": "> You can start the quiz without waiting for chorus analysis, but if analysis is not complete, playback positions for correct answers, time-ups, and skips may start from the beginning of the song instead of the chorus.",
 		"msg.q.init.description.playlist_type.playlist": "Playlist",

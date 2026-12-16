@@ -147,6 +147,7 @@
 		"msg.q.init.analysis_count": "サビ解析済み: `{0}/{1}`",
 		"msg.q.init.analysis_progress": "サビ解析中... `{0}/{1}`",
 		"msg.q.init.analysis_complete": "サビ解析完了 `{0}/{1}`",
+		"msg.q.init.analysis_fetching": "サビ解析状況を取得中...",
 		"msg.q.init.analysis_unavailable": "サビ解析状況を取得できませんでした。",
 		"msg.q.init.analysis_note": "> サビ解析を待たずにクイズを開始できますが、解析が完了していない場合、正解・タイムアップ・スキップ時の再生位置がサビではなく曲の先頭になる可能性があります。",
 		"msg.q.init.description.playlist_type.playlist": "プレイリスト",
