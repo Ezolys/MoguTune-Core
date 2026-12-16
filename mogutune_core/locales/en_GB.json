@@ -185,6 +185,8 @@
 		"msg.q.playback_exception_skip.title": "Playback Error",
 		"msg.q.playback_exception_skip.description": "The track could not be played, so this question will be skipped.\n\n☑️ Target track: **{0}**\n\n**[🎧 Listen]({1})**",
 		"view.q.ready_button.label": "Ready",
+		"view.q.ready_button.label.after_analysis": "Start after chorus analysis",
+		"view.q.ready_button.label.after_analysis_waiting": "Start after chorus analysis (waiting)",
 		"view.q.ready_button.not_joined": "You have not joined this quiz, so you cannot ready!",
 		"view.q.ready_button.session_not_found": "The target quiz has already ended.",
 		"msg.q.ready.hint": "Press Ready when you're set. The quiz starts when {0} are ready.",

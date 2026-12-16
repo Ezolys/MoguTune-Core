@@ -185,6 +185,8 @@
 		"msg.q.playback_exception_skip.title": "再生エラー",
 		"msg.q.playback_exception_skip.description": "楽曲を再生できなかったため、この問題をスキップします。\n\n☑️ 対象楽曲: **{0}**\n\n**[🎧 聴く]({1})**",
 		"view.q.ready_button.label": "準備完了",
+		"view.q.ready_button.label.after_analysis": "サビ解析終了後に開始",
+		"view.q.ready_button.label.after_analysis_waiting": "サビ解析終了後に開始 (待機中)",
 		"view.q.ready_button.not_joined": "あなたはこのクイズに参加していないため、準備完了できません！",
 		"view.q.ready_button.session_not_found": "対象のクイズは既に終了しています。",
 		"msg.q.ready.hint": "準備ができたら準備完了ボタンを押してください。{0} が準備完了すると開始します。",
