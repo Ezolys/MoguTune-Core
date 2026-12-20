@@ -49,6 +49,12 @@
 		"cmd.play.query_preset": "Preset",
 		"cmd.play.query_playlist": "Playlist",
 		"cmd.play.playlist_not_found": "The specified playlist was not found.",
+		"cmd.play.modal.title": "Start Quiz",
+		"cmd.play.modal.url_label": "Playlist URL",
+		"cmd.play.modal.url_placeholder": "https://www.youtube.com/playlist?list=...",
+		"cmd.play.modal.q_count_label": "Number of questions (1-50)",
+		"cmd.play.modal.empty_url": "Please enter a playlist URL.",
+		"cmd.play.modal.invalid_q_count": "Please enter a whole number between 1 and 50 for the question count.",
 		"cmd.playlist.new.created": "Playlist created!\n- Name: **{0}**\n- Tracks: `{1}`",
 		"cmd.playlist.new.created_empty": "Empty playlist created!\n- Name: **{0}**\n- Tracks: `0`\n(Add tracks with `playlist add`)",
 		"cmd.playlist.add.result": "Added tracks to the playlist.\n- Added: `{0}`\n- Skipped: `{1}`",
@@ -241,7 +247,7 @@
 			"options": {
 				"query": {
 					"name": "query",
-					"description": "URL of the playlist to use for the quiz (YouTube, Spotify, SoundCloud, Bandcamp)"
+					"description": "Playlist URL (YouTube, Spotify, SoundCloud, Bandcamp). Omit to enter it in a dialog."
 				},
 				"q_count": {
 					"name": "q_count",

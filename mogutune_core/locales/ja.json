@@ -49,6 +49,12 @@
 		"cmd.play.query_preset": "プリセット",
 		"cmd.play.query_playlist": "プレイリスト",
 		"cmd.play.playlist_not_found": "指定されたプレイリストが見つかりませんでした。",
+		"cmd.play.modal.title": "クイズを開始",
+		"cmd.play.modal.url_label": "プレイリストのURL",
+		"cmd.play.modal.url_placeholder": "https://www.youtube.com/playlist?list=...",
+		"cmd.play.modal.q_count_label": "問題数 (1〜50)",
+		"cmd.play.modal.empty_url": "プレイリストのURLを入力してください。",
+		"cmd.play.modal.invalid_q_count": "問題数は 1〜50 の整数で入力してください。",
 		"cmd.playlist.new.created": "プレイリストを作成しました！\n- 名前: **{0}**\n- 曲数: `{1}` 曲",
 		"cmd.playlist.new.created_empty": "空のプレイリストを作成しました！\n- 名前: **{0}**\n- 曲数: `0` 曲\n(`playlist add` で楽曲を追加できます)",
 		"cmd.playlist.add.result": "プレイリストに楽曲を追加しました。\n- 追加: `{0}` 曲\n- スキップ: `{1}` 曲",
@@ -241,7 +247,7 @@
 			"options": {
 				"query": {
 					"name": "query",
-					"description": "クイズに使用するプレイリストのURL (YouTube, Spotify, SoundCloud, Bandcamp)"
+					"description": "クイズに使用するプレイリストのURL (YouTube, Spotify, SoundCloud, Bandcamp) [省略時は入力画面を表示]"
 				},
 				"q_count": {
 					"name": "q_count",
