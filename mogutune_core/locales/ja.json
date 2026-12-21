@@ -53,6 +53,9 @@
 		"cmd.play.modal.url_label": "プレイリストのURL",
 		"cmd.play.modal.url_placeholder": "https://www.youtube.com/playlist?list=...",
 		"cmd.play.modal.q_count_label": "問題数 (1〜50)",
+		"cmd.play.modal.playback_mode_label": "再生モード",
+		"cmd.play.modal.playback_mode.intro": "曲の先頭から",
+		"cmd.play.modal.playback_mode.chorus": "サビから",
 		"cmd.play.modal.empty_url": "プレイリストのURLを入力してください。",
 		"cmd.play.modal.invalid_q_count": "問題数は 1〜50 の整数で入力してください。",
 		"cmd.playlist.new.created": "プレイリストを作成しました！\n- 名前: **{0}**\n- 曲数: `{1}` 曲",
@@ -180,11 +183,14 @@
 		"msg.q.init.analysis_fetching": "サビ解析状況を取得中...",
 		"msg.q.init.analysis_unavailable": "サビ解析状況を取得できませんでした。",
 		"msg.q.init.analysis_note": "> サビ解析を待たずにクイズを開始できますが、解析が完了していない場合、正解・タイムアップ・スキップ時の再生位置がサビではなく曲の先頭になる可能性があります。",
+		"msg.q.init.analysis_note.chorus": "> サビから再生するモードでは、サビ位置を取得できない曲は出題されません。サビ位置は自動検出のため誤る場合があります。終了後のフィードバックから報告できます。",
+		"msg.q.init.playback_mode.chorus": "- 再生位置: サビから",
 		"msg.q.init.description.playlist_type.playlist": "プレイリスト",
 		"msg.q.init.description.playlist_type.album": "アルバム",
 		"msg.q.init.lufs_progress": "ラウドネス解析中... ({0}/{1})",
 		"msg.q.init.must_be_at_least_two_songs": "楽曲数は2曲以上である必要があります！\n(重複した楽曲がプレイリストに含まれている場合は除外されます)",
 		"msg.q.init.not_enough_song": "楽曲数 (`{0}`) は問題数 (`{1}`) を上回る必要があります！\n(重複した楽曲がプレイリストに含まれている場合は除外されます)",
+		"msg.q.init.not_enough_chorus_songs": "サビから再生できる楽曲が足りません！\n(利用可能: `{0}` 曲 / 必要: `{1}` 曲)",
 		"msg.q.footer.analysis_done": "サビ再生位置: 解析済み",
 		"msg.q.footer.analysis_pending": "サビ再生位置: 未解析",
 		"msg.q.others": "他 {0} 人",
@@ -252,6 +258,14 @@
 				"q_count": {
 					"name": "q_count",
 					"description": "出題する問題の数 (1~50) [デフォルト: 10]"
+				},
+				"playback_mode": {
+					"name": "playback_mode",
+					"description": "曲の再生開始位置 (intro: 曲の先頭から / chorus: サビから) [デフォルト: intro]",
+					"choices": {
+						"intro": "曲の先頭から",
+						"chorus": "サビから"
+					}
 				}
 			}
 		},

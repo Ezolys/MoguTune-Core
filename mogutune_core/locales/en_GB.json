@@ -53,6 +53,9 @@
 		"cmd.play.modal.url_label": "Playlist URL",
 		"cmd.play.modal.url_placeholder": "https://www.youtube.com/playlist?list=...",
 		"cmd.play.modal.q_count_label": "Number of questions (1-50)",
+		"cmd.play.modal.playback_mode_label": "Playback mode",
+		"cmd.play.modal.playback_mode.intro": "From start",
+		"cmd.play.modal.playback_mode.chorus": "From chorus",
 		"cmd.play.modal.empty_url": "Please enter a playlist URL.",
 		"cmd.play.modal.invalid_q_count": "Please enter a whole number between 1 and 50 for the question count.",
 		"cmd.playlist.new.created": "Playlist created!\n- Name: **{0}**\n- Tracks: `{1}`",
@@ -180,11 +183,14 @@
 		"msg.q.init.analysis_fetching": "Fetching chorus analysis status...",
 		"msg.q.init.analysis_unavailable": "Could not fetch chorus analysis status.",
 		"msg.q.init.analysis_note": "> You can start the quiz without waiting for chorus analysis, but if analysis is not complete, playback positions for correct answers, time-ups, and skips may start from the beginning of the song instead of the chorus.",
+		"msg.q.init.analysis_note.chorus": "> In chorus mode, songs whose chorus position cannot be retrieved are excluded from the quiz. Chorus positions are auto-detected and may be inaccurate. You can report issues via feedback after the quiz.",
+		"msg.q.init.playback_mode.chorus": "- Playback: from chorus",
 		"msg.q.init.description.playlist_type.playlist": "Playlist",
 		"msg.q.init.description.playlist_type.album": "Album",
 		"msg.q.init.lufs_progress": "Analyzing loudness... ({0}/{1})",
 		"msg.q.init.must_be_at_least_two_songs": "There must be at least 2 songs!\n(Duplicate songs will be excluded if present in the playlist)",
 		"msg.q.init.not_enough_song": "The number of songs (`{0}`) must exceed the number of questions (`{1}`)!\n(Duplicate songs will be excluded if present in the playlist)",
+		"msg.q.init.not_enough_chorus_songs": "Not enough songs available to play from the chorus!\n(Available: `{0}` / Required: `{1}`)",
 		"msg.q.footer.analysis_done": "Chorus: ready",
 		"msg.q.footer.analysis_pending": "Chorus: pending",
 		"msg.q.others": "and {0} more",
@@ -252,6 +258,14 @@
 				"q_count": {
 					"name": "q_count",
 					"description": "Number of questions to ask (1-50) [Default: 10]"
+				},
+				"playback_mode": {
+					"name": "playback_mode",
+					"description": "Where each song starts playing (intro: from start / chorus: from chorus) [Default: intro]",
+					"choices": {
+						"intro": "From start",
+						"chorus": "From chorus"
+					}
 				}
 			}
 		},
