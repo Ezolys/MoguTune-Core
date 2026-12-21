@@ -227,7 +227,6 @@
 		"view.q.ready_button.label.after_analysis_waiting": "サビ解析終了後に開始 (待機中)",
 		"view.q.ready_button.not_joined": "あなたはこのクイズに参加していないため、準備完了できません！",
 		"view.q.ready_button.session_not_found": "対象のクイズは既に終了しています。",
-		"view.q.ready_button.do_not_have_permission": "あなたはこのクイズの主催者ではないため、サビ解析終了後に開始することはできません！",
 		"msg.q.ready.hint": "準備ができたら準備完了ボタンを押してください。{0} が準備完了すると開始します。",
 		"msg.q.ready_timeout.title": "開始中止",
 		"msg.q.ready_timeout.description": "一定時間内に準備完了が揃わなかったため、クイズを開始できませんでした。",
