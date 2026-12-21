@@ -21,6 +21,8 @@ class Action(Enum):
 	"""問題をスキップ"""
 	END = "end"
 	"""クイズを終了"""
+	START = "start"
+	"""クイズを開始"""
 
 
 class HostProgression:
