@@ -68,6 +68,28 @@ def check_raise_hand(state: AnswerState, roster: Roster, user_id: int) -> Player
 	return player
 
 
+def order_raise_hand_candidates(candidates: list[tuple[int, int]]) -> list[tuple[int, int]]:
+	"""早押し候補 (snowflake, user_id) を snowflake 昇順に並べ、同一ユーザーは最古の1件だけ残す"""
+	earliest: dict[int, int] = {}
+	for snowflake, user_id in candidates:
+		if user_id not in earliest or snowflake < earliest[user_id]:
+			earliest[user_id] = snowflake
+	return sorted(((snowflake, user_id) for user_id, snowflake in earliest.items()), key=lambda item: (item[0], item[1]))
+
+
+def select_raise_hand_winner(
+	state: AnswerState, roster: Roster, candidates: list[tuple[int, int]]
+) -> tuple[tuple[int, int] | None, dict[int, RaiseHandError]]:
+	"""Snowflake 昇順に候補を評価し、最初に受理された候補と、それより前に拒否されたユーザーの理由を返す"""
+	rejected: dict[int, RaiseHandError] = {}
+	for snowflake, user_id in order_raise_hand_candidates(candidates):
+		result = check_raise_hand(state, roster, user_id)
+		if isinstance(result, Player):
+			return (snowflake, user_id), rejected
+		rejected[user_id] = result
+	return None, rejected
+
+
 def generate_choices(correct: Track, pool: list[Track], rng: random.Random) -> list[Track]:
 	"""正解以外から4つサンプルし、正解を足してシャッフルした5択を返す"""
 	other_tracks = [t for t in pool if t.uri != correct.uri]

@@ -75,6 +75,34 @@ def test_answer_timeout_golden() -> None:
 	assert player.miss is data["expected"]["miss"]
 
 
+def test_select_raise_hand_winner_orders_by_snowflake() -> None:
+	roster = _roster_with([1, 2, 3])
+	state = _make_state()
+	# 到着順 (2 → 1 → 3) ではなく snowflake の昇順 (3 → 2 → 1) で勝者を決める
+	candidates = [(30, 2), (20, 1), (10, 3)]
+	winner, rejected = answers.select_raise_hand_winner(state, roster, candidates)
+	assert winner == (10, 3)
+	assert rejected == {}
+
+
+def test_select_raise_hand_winner_dedupes_user_and_skips_rejected() -> None:
+	roster = _roster_with([1, 2, 3], [True, False, False])
+	state = _make_state()
+	# user 1 は miss なので飛ばし、重複した user 2 は最古の snowflake のみ採用する
+	candidates = [(10, 1), (30, 2), (20, 2), (40, 3)]
+	winner, rejected = answers.select_raise_hand_winner(state, roster, candidates)
+	assert winner == (20, 2)
+	assert rejected == {1: answers.RaiseHandError.MISS}
+
+
+def test_select_raise_hand_winner_none_when_all_rejected() -> None:
+	roster = _roster_with([1, 2])
+	state = _make_state(can_answer=False)
+	winner, rejected = answers.select_raise_hand_winner(state, roster, [(10, 1), (20, 2)])
+	assert winner is None
+	assert rejected == {1: answers.RaiseHandError.CANNOT_ANSWER, 2: answers.RaiseHandError.CANNOT_ANSWER}
+
+
 def test_generate_choices() -> None:
 	correct = Track(uri="c", title="C", author="a", source="youtube")
 	pool = [Track(uri=f"u{i}", title=f"t{i}", author="a", source="youtube") for i in range(8)]
