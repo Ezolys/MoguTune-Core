@@ -78,8 +78,8 @@ def generate_choices(correct: Track, pool: list[Track], rng: random.Random) -> l
 
 
 def is_correct(answer_uri: str | None, current_uri: str | None) -> bool:
-	"""解答が正解かどうかを判定する"""
-	return current_uri == answer_uri
+	"""解答が正解かどうかを判定する (None 同士は不正解)"""
+	return current_uri is not None and answer_uri is not None and current_uri == answer_uri
 
 
 def refresh_misses(roster: Roster) -> None:

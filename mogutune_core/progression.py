@@ -2,6 +2,8 @@
 
 from enum import Enum
 
+from mogutune_core.roster import Roster
+
 
 class Mode(Enum):
 	"""進行モード"""
@@ -42,10 +44,12 @@ class VoteProgression:
 		self._votes: dict[int, Action] = {}
 		"""ユーザーID → 投票内容"""
 
-	def vote(self, action: Action, user_id: int) -> None:
-		"""投票する (重複投票は無視)"""
-		if user_id not in self._votes:
-			self._votes[user_id] = action
+	def vote(self, action: Action, user_id: int, roster: Roster) -> bool:
+		"""投票する (参加者以外・重複投票は無視して False を返す)"""
+		if not roster.is_joined(user_id) or user_id in self._votes:
+			return False
+		self._votes[user_id] = action
+		return True
 
 	def unvote_on_leave(self, user_id: int) -> None:
 		"""退出時に投票を取り消す"""

@@ -88,7 +88,7 @@ def test_is_correct() -> None:
 	assert answers.is_correct("a", "a") is True
 	assert answers.is_correct("a", "b") is False
 	assert answers.is_correct(None, "a") is False
-	assert answers.is_correct(None, None) is True
+	assert answers.is_correct(None, None) is False
 
 
 def test_refresh_misses() -> None:
