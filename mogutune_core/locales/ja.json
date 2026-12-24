@@ -194,6 +194,7 @@
 		"msg.q.init.not_enough_song": "楽曲数 (`{0}`) は問題数 (`{1}`) を上回る必要があります！\n(重複した楽曲がプレイリストに含まれている場合は除外されます)",
 		"msg.q.init.not_enough_chorus_songs": "サビから再生できる楽曲が足りません！\n(利用可能: `{0}` 曲 / 必要: `{1}` 曲)",
 		"msg.q.init.playlist_truncated": "プレイリストが大きいため、先頭 `{0}` 曲のみ使用します！",
+		"view.q.replay.no_permission": "このボタンを使用するには、このチャンネルでメッセージを送信する権限が必要です！",
 		"msg.q.footer.analysis_done": "サビ再生位置: 解析済み",
 		"msg.q.footer.analysis_pending": "サビ再生位置: 未解析",
 		"msg.q.others": "他 {0} 人",
