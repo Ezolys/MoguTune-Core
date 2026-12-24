@@ -193,6 +193,7 @@
 		"msg.q.init.must_be_at_least_two_songs": "There must be at least 2 songs!\n(Duplicate songs will be excluded if present in the playlist)",
 		"msg.q.init.not_enough_song": "The number of songs (`{0}`) must exceed the number of questions (`{1}`)!\n(Duplicate songs will be excluded if present in the playlist)",
 		"msg.q.init.not_enough_chorus_songs": "Not enough songs available to play from the chorus!\n(Available: `{0}` / Required: `{1}`)",
+		"msg.q.init.playlist_truncated": "The playlist is too large, so only the first `{0}` songs will be used!",
 		"msg.q.footer.analysis_done": "Chorus: ready",
 		"msg.q.footer.analysis_pending": "Chorus: pending",
 		"msg.q.others": "and {0} more",
